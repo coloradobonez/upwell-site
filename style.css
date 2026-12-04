@@ -1,21 +1,22 @@
+/* The app's colors (docs/design-system.md): sunlit shallows, and warm turquoise in dark mode. */
 :root {
-  --bg: #f8f7f3;
-  --card: #fffefb;
-  --ink: #2f3a35;
-  --muted: #5f6b65;
-  --line: #e3e7e1;
-  --rose: #9c6870;
-  --sky: #4c6a7e;
+  --bg: #e4f2f4;
+  --card: #ffffff;
+  --ink: #1f4049;
+  --muted: #4f727a;
+  --line: #cfe3e7;
+  --accent: #b85a43;
+  --link: #17709c;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #222a26;
-    --card: #2c3631;
-    --ink: #e8eee9;
-    --muted: #b4c1b9;
-    --line: #3b4741;
-    --rose: #deb0b5;
-    --sky: #bcd8e6;
+    --bg: #173b40;
+    --card: #1f4a50;
+    --ink: #e6f4f2;
+    --muted: #a6c7c6;
+    --line: #2c5a60;
+    --accent: #f2a98f;
+    --link: #7fd8e0;
   }
 }
 * { box-sizing: border-box; }
@@ -26,14 +27,20 @@ body {
   font: 17px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 main { max-width: 680px; margin: 0 auto; padding: 56px 16px 72px; }
-h1, h2 { font-family: "Fraunces", Georgia, serif; font-weight: 500; line-height: 1.2; }
+h1, h2 { font-family: "Nunito", system-ui, sans-serif; font-weight: 700; line-height: 1.2; }
 h1 { font-size: 2.4rem; margin: 0 0 8px; }
+h1.brand { font-weight: 800; }
 h2 { font-size: 1.3rem; margin: 36px 0 8px; }
-.tagline { color: var(--rose); font-style: italic; font-size: 1.15rem; margin: 0 0 32px; }
-.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px 24px; margin: 24px 0; }
-a { color: var(--sky); }
+.tagline { color: var(--accent); font-size: 1.15rem; margin: 0 0 32px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 20px 24px; margin: 24px 0; }
+a { color: var(--link); }
 ul { padding-left: 1.2em; }
 li { margin: 6px 0; }
 .muted { color: var(--muted); font-size: 0.95rem; }
 footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
 h1.brand { display: flex; align-items: center; gap: 14px; }
+h1.brand img { border-radius: 12px; }
+.hero { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.hero .tagline { margin-bottom: 0; }
+.hero .turtles { flex: none; width: 148px; height: auto; transform: rotate(8deg); }
+@media (max-width: 520px) { .hero .turtles { width: 96px; } h1 { font-size: 2rem; } }

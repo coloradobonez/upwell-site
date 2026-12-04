@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Upwell Privacy Policy</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/svg+xml" href="upwell.svg">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="favicon.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
   <p class="muted"><a href="index.html">← Upwell</a></p>
   <h1>Privacy policy</h1>
-  <p class="muted">Effective November 26, 2026 (updated the same day to cover lives, replays, Twitch, YouTube Analytics, TikTok, Instagram, Facebook, and more AI choices, and on November 27, 2026 to describe the sign-in helper, how long YouTube data is kept, and the update check)</p>
+  <p class="muted">Effective November 26, 2026 (updated the same day to cover lives, replays, Twitch, YouTube Analytics, TikTok, Instagram, Facebook, and more AI choices, on November 27, 2026 to describe the sign-in helper, how long YouTube data is kept, and the update check, and on December 3, 2026 to cover reading your TikTok, Instagram, and Facebook statistics)</p>
 
   <p>Upwell is a desktop app that runs on your own computer. This policy explains what it does with
   your information. The short version: your data stays on your computer, and Upwell only sends
@@ -25,7 +25,7 @@
     <li>Your library: video details, titles, descriptions, tags, notes, exports, and upload history,
       kept in a local database in your Windows user folder.</li>
     <li>Channel statistics, whether you import them from a YouTube Studio export file or Upwell reads
-      them from YouTube Analytics.</li>
+      them from YouTube Analytics, TikTok, Instagram, Facebook, or Twitch.</li>
     <li>Sign-in credentials (your Google sign-in token and any API key you add), kept in Windows
       Credential Manager on your computer.</li>
   </ul>
@@ -97,25 +97,30 @@
     <li><strong>Manage your schedule</strong> (<code>channel:manage:schedule</code>): to add a stream you plan
       in Upwell to your Twitch schedule when you press Add to schedule.</li>
   </ul>
-  <p>Upwell also reads your channel's name and your past broadcasts' titles, dates, lengths, and view
-  counts to show them in Channel insights. The sign-in token stays in Windows Credential Manager on your
+  <p>Upwell also reads your channel's name, your follower count, and your past broadcasts' titles,
+  dates, lengths, and view counts to show them in Channel insights. The sign-in token stays in Windows Credential Manager on your
   computer, and the information is stored only there. Nothing is sold, shared, or used for advertising.
   You can disconnect in Upwell's settings or in your
   <a href="https://www.twitch.tv/settings/connections">Twitch connections</a>.</p>
 
   <h2>TikTok data</h2>
   <p>If you connect a TikTok account, Upwell signs in with TikTok's Login Kit (in your browser) and asks
-  for three permissions:</p>
+  for two permissions:</p>
   <ul>
     <li><strong>Basic profile</strong> (<code>user.info.basic</code>): to show which account is connected.</li>
     <li><strong>Post to TikTok</strong> (<code>video.publish</code>): to post the video you choose, with the
       caption, audience, and settings you pick, when you press Post to TikTok.</li>
-    <li><strong>Upload to drafts</strong> (<code>video.upload</code>): to send the video you choose to your
-      TikTok drafts when you press Send to TikTok drafts.</li>
+  </ul>
+  <p>If you press Allow insights in Channel insights, Upwell asks for two more, which are read-only:</p>
+  <ul>
+    <li><strong>Your account's statistics</strong> (<code>user.info.stats</code>): your follower, like, and
+      video counts.</li>
+    <li><strong>Your public videos</strong> (<code>video.list</code>): your public videos' captions, dates,
+      lengths, and view, like, comment, and share counts, to show them in Channel insights.</li>
   </ul>
   <p>Upwell reads your account's nickname, username, and posting options (such as who can watch and
   whether comments, Duet, and Stitch are allowed) each time you open the TikTok post form, and keeps the
-  IDs of the posts it made. The sign-in token stays in Windows Credential Manager on your computer, and
+  IDs of the posts it made. If you allowed insights, it also keeps the statistics above. The sign-in token stays in Windows Credential Manager on your computer, and
   the information is stored only there. With Upwell's built-in connection, signing in, renewing, and
   disconnecting pass through the sign-in helper described above, which stores nothing. Nothing is sold, shared, or used for advertising. You can
   disconnect in Upwell's settings, which revokes Upwell's access, or under Security and permissions in
@@ -128,9 +133,13 @@
   <code>instagram_basic</code>), to post Reels to that Instagram account
   (<code>instagram_content_publish</code>), and to post Reels to your Page (<code>pages_manage_posts</code>).
   Upwell posts only the video and caption you choose, when you press Post and confirm.</p>
-  <p>Upwell keeps the name and ID of the Page you pick, its Instagram username and ID, and the IDs and
-  links of the Reels it posted. The Page token stays in Windows Credential Manager on your computer, and
-  the information is stored only there. With Upwell's built-in connection, the one-time sign-in code
+  <p>Upwell also reads your Instagram account's and Page's follower counts and your posts' and Reels' captions, dates, lengths,
+  likes, and comments to show them in Channel insights. If you press Allow insights, it asks for two
+  more read-only permissions, <code>instagram_manage_insights</code> and <code>read_insights</code>, to read
+  their views, reach, shares, saves, and watch time.</p>
+  <p>Upwell keeps the name and ID of the Page you pick, its Instagram username and ID, the IDs and
+  links of the Reels it posted, and the statistics above. Your sign-in token and the Page token stay in
+  Windows Credential Manager on your computer, and the information is stored only there. With Upwell's built-in connection, the one-time sign-in code
   passes through the sign-in helper described above, which stores nothing; the Page token never does. Nothing is sold, shared, or used for advertising. You can
   disconnect in Upwell's settings, and remove Upwell's access in your Facebook settings under Business
   Integrations or in Instagram's Accounts Center.</p>
@@ -165,7 +174,8 @@
       got from YouTube. You can also remove access at
       <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
     <li><strong>Disconnect TikTok, Instagram and Facebook, or Twitch</strong> in Upwell's settings. This
-      deletes the stored sign-in tokens from your computer.</li>
+      deletes the stored sign-in tokens and the statistics Upwell read from that platform from your
+      computer.</li>
     <li><strong>Delete everything</strong> by uninstalling Upwell and removing its data folder
       (<code>%APPDATA%\app.upwell.desktop</code>). Your original videos are never touched.</li>
   </ul>
