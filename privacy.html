@@ -13,7 +13,7 @@
 <main>
   <p class="muted"><a href="index.html">← Upwell</a></p>
   <h1>Privacy policy</h1>
-  <p class="muted">Effective November 26, 2026 (updated the same day to cover lives, replays, Twitch, YouTube Analytics, TikTok, Instagram, Facebook, and more AI choices, on November 27, 2026 to describe the sign-in helper, how long YouTube data is kept, and the update check, and on December 3, 2026 to cover reading your TikTok, Instagram, and Facebook statistics)</p>
+  <p class="muted">Effective November 26, 2026 (updated the same day to cover lives, replays, Twitch, YouTube Analytics, TikTok, Instagram, Facebook, and more AI choices, on November 27, 2026 to describe the sign-in helper, how long YouTube data is kept, and the update check, on December 3, 2026 to cover reading your TikTok, Instagram, and Facebook statistics, and on December 4, 2026 to cover backups in Google Drive)</p>
 
   <p>Upwell is a desktop app that runs on your own computer. This policy explains what it does with
   your information. The short version: your data stays on your computer, and Upwell only sends
@@ -69,7 +69,8 @@
       subscribers, and live viewers) for Channel insights and each video's Results. This is read-only.</li>
   </ul>
   <p>Upwell never deletes anything on YouTube, even though the "manage" permission technically allows it.
-  It can't access anything else in your Google account, such as Gmail or Drive. The information Google
+  It can't access anything else in your Google account, such as Gmail, or your Drive (backups, below, use
+  a separate permission you give only if you turn them on). The information Google
   returns (your channel's name, your stream keys' names, the IDs of the videos and lives you publish, your
   videos' titles, descriptions, tags, and publish times, and their statistics)
   is stored only on your computer and used only to show you what's connected, link to what you've
@@ -87,6 +88,25 @@
   including the Limited Use requirements. Uploads are also subject to the
   <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and
   <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
+
+  <h2>Backups in Google Drive</h2>
+  <p>To carry your library to another computer, you can back it up to your own Google Drive
+  (Settings → Backup). This is off until you connect Google Drive. Upwell then asks Google for one permission:</p>
+  <ul>
+    <li><strong>See, create, and delete its own configuration data in your Google Drive</strong>
+      (<code>drive.appdata</code>): a hidden folder only Upwell can use. Upwell can't see or change any other
+      file in your Drive, and the folder doesn't appear in your Drive's file list.</li>
+  </ul>
+  <p>When you press Back up, Upwell puts one file in that folder: your library (brands, video details,
+  titles, descriptions, captions, the calendar, notes, upload history, and the statistics described on this
+  page) and your transcripts. It doesn't include your videos, sign-in tokens, API keys, or settings.
+  Each backup replaces the one before. The file goes straight from your computer to your Google Drive and
+  counts against your own Drive storage; the developer never receives it. Upwell reads it only when you
+  press Restore. On a computer where you haven't connected YouTube, YouTube information in a restored
+  library follows the same rules as above and is deleted.</p>
+  <p>To remove it, press Disconnect in Settings → Backup (this revokes the permission; the backup stays in
+  your Drive), then delete Upwell's hidden data in Google Drive under Settings → Manage apps → Upwell →
+  Delete hidden app data. A backup you save as a file goes only where you save it.</p>
 
   <h2>Twitch data</h2>
   <p>If you connect a Twitch channel, Upwell signs in with Twitch's device code flow (you approve a
@@ -179,6 +199,8 @@
       deletes the stored sign-in token, and deletes the channel's videos, statistics, and insights Upwell
       got from YouTube. You can also remove access at
       <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
+    <li><strong>Delete your Google Drive backup</strong>: in Google Drive, open Settings → Manage apps,
+      and choose Delete hidden app data next to Upwell. Then press Disconnect in Settings → Backup.</li>
     <li><strong>Disconnect TikTok, Instagram and Facebook, or Twitch</strong> in Upwell's settings. This
       deletes the stored sign-in tokens and the statistics Upwell read from that platform from your
       computer.</li>
