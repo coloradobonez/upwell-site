@@ -13,7 +13,7 @@
 <main>
   <p class="muted"><a href="index.html">← Upwell</a></p>
   <h1>Privacy policy</h1>
-  <p class="muted">Effective November 26, 2026 (updated the same day to cover lives, replays, Twitch, YouTube Analytics, TikTok, Instagram, Facebook, and more AI choices, on November 27, 2026 to describe the sign-in helper, how long YouTube data is kept, and the update check, on December 3, 2026 to cover reading your TikTok, Instagram, and Facebook statistics, and on December 4, 2026 to cover backups in Google Drive)</p>
+  <p class="muted">Effective November 26, 2026 (updated the same day to cover lives, replays, Twitch, YouTube Analytics, TikTok, Instagram, Facebook, and more AI choices, on November 27, 2026 to describe the sign-in helper, how long YouTube data is kept, and the update check, on December 3, 2026 to cover reading your TikTok, Instagram, and Facebook statistics, on December 4, 2026 to cover backups in Google Drive, and on December 16, 2026 to cover Pinterest)</p>
 
   <p>Upwell is a desktop app that runs on your own computer. This policy explains what it does with
   your information. The short version: your data stays on your computer, and Upwell only sends
@@ -25,7 +25,7 @@
     <li>Your library: video details, titles, descriptions, tags, notes, exports, and upload history,
       kept in a local database in your Windows user folder.</li>
     <li>Channel statistics, whether you import them from a YouTube Studio export file or Upwell reads
-      them from YouTube Analytics, TikTok, Instagram, Facebook, or Twitch.</li>
+      them from YouTube Analytics, TikTok, Instagram, Facebook, Pinterest, or Twitch.</li>
     <li>Sign-in credentials (your Google sign-in token and any API key you add), kept in Windows
       Credential Manager on your computer.</li>
   </ul>
@@ -33,24 +33,24 @@
   Upwell has no analytics, ads, or tracking.</p>
 
   <h2>The sign-in helper</h2>
-  <p>TikTok and Meta only complete a sign-in when the app's secret key is included, and a secret
-  can't be kept safe inside a desktop app. So when you connect TikTok, Instagram, or Facebook with
-  Upwell's built-in connection, a small sign-in helper run for Upwell (hosted on Cloudflare) adds
-  that secret:</p>
+  <p>TikTok, Meta, and Pinterest only complete a sign-in when the app's secret key is included, and a
+  secret can't be kept safe inside a desktop app. So when you connect TikTok, Instagram, Facebook, or
+  Pinterest with Upwell's built-in connection, a small sign-in helper run for Upwell (hosted on
+  Cloudflare) adds that secret:</p>
   <ul>
-    <li>The one-time sign-in code from TikTok or Facebook goes from your computer to the helper, which
-      adds the secret, sends it on to TikTok or Meta, and passes their answer (your sign-in token)
-      straight back to your computer. For TikTok, renewing the sign-in and disconnecting go the same
-      way.</li>
+    <li>The one-time sign-in code from TikTok, Facebook, or Pinterest goes from your computer to the
+      helper, which adds the secret, sends it on to TikTok, Meta, or Pinterest, and passes their answer
+      (your sign-in token) straight back to your computer. For TikTok and Pinterest, renewing the
+      sign-in and disconnecting go the same way.</li>
     <li>The helper stores nothing: no codes, tokens, accounts, or logs of what passes through. Your
       Facebook Page token never passes through it; Upwell gets that from Facebook directly.</li>
     <li>Like any website, Cloudflare sees your computer's network address when the helper is used; the
       helper uses it only to limit repeated attempts from one network.</li>
     <li>Your videos, captions, and library never go through it. Posting goes straight from your
-      computer to TikTok, Instagram, or Facebook.</li>
+      computer to TikTok, Instagram, Facebook, or Pinterest.</li>
   </ul>
-  <p>If you set up your own TikTok or Meta developer app in Upwell's settings instead, the helper isn't
-  used at all. YouTube and Twitch don't need it.</p>
+  <p>If you set up your own TikTok, Meta, or Pinterest developer app in Upwell's settings instead, the
+  helper isn't used at all. YouTube and Twitch don't need it.</p>
 
   <h2>Google and YouTube data</h2>
   <p>Upwell uses YouTube API Services. If you connect a YouTube channel, Upwell asks Google for four permissions:</p>
@@ -170,6 +170,22 @@
   disconnect in Upwell's settings, and remove Upwell's access in your Facebook settings under Business
   Integrations or in Instagram's Accounts Center.</p>
 
+  <h2>Pinterest data</h2>
+  <p>If you connect a Pinterest account, Upwell signs in with Pinterest (in your browser) and asks for
+  permission to see your account and boards (<code>user_accounts:read</code>, <code>boards:read</code>),
+  to create Pins (<code>pins:write</code>, <code>boards:write</code>, which Pinterest requires for
+  creating a Pin), and to read your Pins (<code>pins:read</code>). Upwell creates a Pin only from the
+  video or picture, board, title, description, link, and alt text you choose, when you press Pin and
+  confirm. It doesn't delete or change your existing Pins or boards.</p>
+  <p>Upwell reads your account's username and follower count, your boards' names, and your newest Pins'
+  titles, descriptions, dates, and statistics (impressions, saves, Pin clicks, outbound clicks, comments, and
+  reactions over the last 90 days) to show them in Channel insights. It keeps the IDs of the Pins it created and the
+  statistics above. Your sign-in token stays in your computer's secure credential store, and the
+  information is stored only there. With Upwell's built-in connection, signing in, renewing, and
+  disconnecting pass through the sign-in helper described above, which stores nothing. Nothing is sold,
+  shared, or used for advertising. You can disconnect in Upwell's settings, which revokes Upwell's
+  access, or remove Upwell under Settings → Security and logins → Apps in Pinterest.</p>
+
   <h2>Optional AI writing help</h2>
   <p>Upwell's free writer runs entirely on your computer and sends nothing. If you add your own API
   key for Claude (Anthropic), ChatGPT (OpenAI), or Gemini (Google) and ask it to write, Upwell sends that
@@ -201,7 +217,7 @@
       <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
     <li><strong>Delete your Google Drive backup</strong>: in Google Drive, open Settings → Manage apps,
       and choose Delete hidden app data next to Upwell. Then press Disconnect in Settings → Backup.</li>
-    <li><strong>Disconnect TikTok, Instagram and Facebook, or Twitch</strong> in Upwell's settings. This
+    <li><strong>Disconnect TikTok, Instagram and Facebook, Pinterest, or Twitch</strong> in Upwell's settings. This
       deletes the stored sign-in tokens and the statistics Upwell read from that platform from your
       computer.</li>
     <li><strong>Delete everything</strong> by uninstalling Upwell and removing its data folder
@@ -212,7 +228,7 @@
   <p>If this policy changes, the new version will be posted on this page with a new effective date.
   Questions? Email <a href="mailto:hello@upwellcreator.com">hello@upwellcreator.com</a>.</p>
 
-  <footer><a href="index.html">Upwell</a> · <a href="terms.html">Terms of service</a> · Not affiliated with or endorsed by YouTube, Google, TikTok, Meta, or Twitch.</footer>
+  <footer><a href="index.html">Upwell</a> · <a href="terms.html">Terms of service</a> · Not affiliated with or endorsed by YouTube, Google, TikTok, Meta, Pinterest, or Twitch.</footer>
 </main>
 </body>
 </html>
