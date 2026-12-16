@@ -13,7 +13,7 @@
 <main>
   <p class="muted"><a href="index.html">← Upwell</a></p>
   <h1>Privacy policy</h1>
-  <p class="muted">Effective November 26, 2026 (updated the same day to cover lives, replays, Twitch, YouTube Analytics, TikTok, Instagram, Facebook, and more AI choices, on November 27, 2026 to describe the sign-in helper, how long YouTube data is kept, and the update check, on December 3, 2026 to cover reading your TikTok, Instagram, and Facebook statistics, on December 4, 2026 to cover backups in Google Drive, and on December 16, 2026 to cover Pinterest)</p>
+  <p class="muted">Effective November 26, 2026 (updated the same day to cover lives, replays, Twitch, YouTube Analytics, TikTok, Instagram, Facebook, and more AI choices, on November 27, 2026 to describe the sign-in helper, how long YouTube data is kept, and the update check, on December 3, 2026 to cover reading your TikTok, Instagram, and Facebook statistics, on December 4, 2026 to cover backups in Google Drive, and on December 16, 2026 to cover Pinterest, make posting to a Facebook Page optional, and explain deleting your data)</p>
 
   <p>Upwell is a desktop app that runs on your own computer. This policy explains what it does with
   your information. The short version: your data stays on your computer, and Upwell only sends
@@ -153,16 +153,20 @@
   the TikTok app.</p>
 
   <h2>Instagram and Facebook data</h2>
-  <p>If you connect Instagram and Facebook, Upwell signs in with Facebook Login and asks for permission to
-  see the Facebook Pages you manage and their linked Instagram professional accounts
+  <p>If you connect Instagram, Upwell signs in with Facebook Login, because Meta only lets apps upload
+  videos to Instagram professional accounts that are linked to a Facebook Page. Upwell asks for
+  permission to see the Facebook Pages you manage and their linked Instagram accounts
   (<code>pages_show_list</code>, <code>pages_read_engagement</code>, <code>business_management</code>,
-  <code>instagram_basic</code>), to post Reels to that Instagram account
-  (<code>instagram_content_publish</code>), and to post Reels to your Page (<code>pages_manage_posts</code>).
-  Upwell posts only the video and caption you choose, when you press Post and confirm.</p>
-  <p>Upwell also reads your Instagram account's and Page's follower counts and your posts' and Reels' captions, dates, lengths,
-  likes, and comments to show them in Channel insights. If you press Allow insights, it asks for two
-  more read-only permissions, <code>instagram_manage_insights</code> and <code>read_insights</code>, to read
-  their views, reach, shares, saves, and watch time.</p>
+  <code>instagram_basic</code>) and to post Reels to that Instagram account
+  (<code>instagram_content_publish</code>). Nothing is posted to your Page. Only if you turn on
+  "Also post to my Facebook Page" does Upwell also ask to post Reels and videos to your Page
+  (<code>pages_manage_posts</code>). Upwell posts only the video and caption you choose, when you press
+  Post and confirm.</p>
+  <p>Upwell also reads your Instagram account's follower count and your posts' and Reels' captions, dates,
+  lengths, likes, and comments to show them in Channel insights (and your Page's, if you post to it). If you
+  press Allow insights, it asks for one more read-only permission, <code>instagram_manage_insights</code>
+  (and <code>read_insights</code> for your Page, if you post to it), to read views, reach, shares, saves,
+  and watch time.</p>
   <p>Upwell keeps the name and ID of the Page you pick, its Instagram username and ID, the IDs and
   links of the Reels it posted, and the statistics above. Your sign-in token and the Page token stay in
   Windows Credential Manager on your computer, and the information is stored only there. With Upwell's built-in connection, the one-time sign-in code
@@ -209,7 +213,10 @@
   and tells you if one is. Nothing about you or your videos is sent; like any website, the site's host
   sees your computer's network address. You can turn this off in Settings → About.</p>
 
-  <h2>Removing your data</h2>
+  <h2 id="delete-your-data">Removing your data</h2>
+  <p>Everything Upwell gets from YouTube, TikTok, Instagram, Facebook, Pinterest, and Twitch is stored only
+  on your own devices, and in your own Google Drive if you turn on backups or sync. The developer has no
+  servers that keep any of it, so there is nothing to delete anywhere else. To remove it:</p>
   <ul>
     <li><strong>Disconnect YouTube</strong> in Upwell's settings. This revokes Upwell's access,
       deletes the stored sign-in token, and deletes the channel's videos, statistics, and insights Upwell
@@ -220,8 +227,15 @@
     <li><strong>Disconnect TikTok, Instagram and Facebook, Pinterest, or Twitch</strong> in Upwell's settings. This
       deletes the stored sign-in tokens and the statistics Upwell read from that platform from your
       computer.</li>
+    <li><strong>Instagram and Facebook</strong>: after disconnecting in Upwell, remove Upwell's access in
+      Facebook under Settings → Business Integrations, or in Instagram's Accounts Center under Apps and
+      websites. That stops Upwell's access on Meta's side; nothing from Meta is kept anywhere but your
+      devices (and your Drive backup, if you made one).</li>
     <li><strong>Delete everything</strong> by uninstalling Upwell and removing its data folder
-      (<code>%APPDATA%\app.upwell.desktop</code>). Your original videos are never touched.</li>
+      (<code>%APPDATA%\app.upwell.desktop</code> on Windows, <code>~/Library/Application Support/app.upwell.desktop</code>
+      on a Mac). On an iPhone, deleting the app removes its data. Your original videos are never touched.</li>
+    <li>Questions, or want help removing something? Email
+      <a href="mailto:hello@upwellcreator.com">hello@upwellcreator.com</a>.</li>
   </ul>
 
   <h2>Changes and contact</h2>
