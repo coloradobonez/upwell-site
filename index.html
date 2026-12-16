@@ -3,62 +3,164 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Upwell</title>
-  <meta name="description" content="Upwell is a calm, local-first desktop app that helps independent creators trim videos, write titles and descriptions, and publish to YouTube, TikTok, Instagram, and Facebook.">
+  <title>Upwell: a calm home for independent video creators</title>
+  <meta name="description" content="Upwell helps independent video creators edit, caption, write, post to YouTube, TikTok, Instagram, Facebook and Pinterest, plan lives, and see what's working, all from their own computer.">
+  <meta property="og:title" content="Upwell">
+  <meta property="og:description" content="Create for your audience. We'll bring it to the surface.">
+  <meta property="og:image" content="https://upwellcreator.com/turtles.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="home.css">
 </head>
-<body>
+<body class="home">
+<header class="top">
+  <a class="mark" href="./"><img src="upwell.png" alt="" width="34" height="34"> upwell</a>
+  <nav>
+    <a href="#features">What it does</a>
+    <a href="#local">Yours, locally</a>
+    <a href="privacy.html">Privacy</a>
+  </nav>
+</header>
+
 <main>
-  <div class="hero">
-    <div>
-      <h1 class="brand"><img src="upwell.png" alt="" width="52" height="52"> Upwell</h1>
-      <p class="tagline">Create for your audience. We'll bring it to the surface.</p>
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">For independent video creators</p>
+      <h1>Create for your audience.<br><span>We'll bring it to the surface.</span></h1>
+      <p class="lede">Upwell is a calm app for making and sharing videos. Edit and caption your clips, write
+      titles in your own voice, post to every platform from one place, and see what's working, all on
+      your own computer.</p>
+      <div class="cta">
+        <a class="button" href="mailto:hello@upwellcreator.com?subject=Upwell%20early%20access">Get early access</a>
+        <span class="soon">Coming soon for Windows, Mac and iPhone</span>
+      </div>
     </div>
-    <img class="turtles" src="turtles.png" alt="A watercolor sea turtle swimming upward with her baby following" width="148" height="230">
-  </div>
-  <p class="muted"><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of service</a></p>
+    <div class="hero-art" aria-hidden="true">
+      <span class="bubble b1"></span><span class="bubble b2"></span><span class="bubble b3"></span><span class="bubble b4"></span>
+      <img src="turtles.png" alt="" width="296" height="460">
+    </div>
+  </section>
 
-  <p>Upwell is a desktop app for Windows that helps independent video creators get from raw footage
-  to a published video without the busywork.</p>
+  <section id="features" class="features">
+    <article class="feature">
+      <div class="copy">
+        <h2>Make it yours</h2>
+        <p>Trim and crop for Shorts or widescreen, add captions straight from what you said, and put text,
+        an emoji or a picture on screen right when it matters. Pick the thumbnail frame, then export.</p>
+        <ul class="ticks">
+          <li>Captions written on your own computer, never uploaded</li>
+          <li>Text, emoji and pictures on screen, timed to the moment</li>
+          <li>Fades, volume and voiceovers</li>
+        </ul>
+      </div>
+      <div class="demo demo-edit" aria-hidden="true">
+        <div class="phone">
+          <span class="ov-tag">Preview</span>
+          <span class="ov-emoji">😂</span>
+          <span class="cap">and that's when the <b>cat</b> walked in</span>
+        </div>
+        <div class="lanes">
+          <div class="lane"><i style="left:4%;width:58%"></i><i class="v2" style="left:64%;width:32%"></i></div>
+          <div class="lane ov"><i style="left:0;width:22%">Preview</i><i style="left:46%;width:14%">😂</i></div>
+          <div class="lane cp"><i style="left:6%;width:18%"></i><i style="left:27%;width:24%"></i><i style="left:54%;width:20%"></i><i style="left:77%;width:16%"></i></div>
+        </div>
+      </div>
+    </article>
 
-  <div class="card">
-    <ul>
-      <li><strong>Trim and export</strong> your videos locally: crop for Shorts or widescreen, fade, adjust volume.</li>
-      <li><strong>Write titles, descriptions, hashtags, and tags</strong> in your own voice, checked against each platform's rules.</li>
-      <li><strong>Pick thumbnail frames</strong> from your video.</li>
-      <li><strong>Publish to your YouTube channel</strong> directly from the app, as private, unlisted, public, or scheduled.</li>
-      <li><strong>Post to TikTok, Instagram Reels, and Facebook Reels</strong> from the same place, with each platform's own caption and settings.</li>
-      <li><strong>Plan and schedule your lives</strong> on YouTube and Twitch: write the title and description, pick a thumbnail, and schedule it, so you just press Start Streaming in OBS.</li>
-      <li><strong>After a live</strong>, mark the best moments for chapters, refresh the replay, and cut Shorts from your recording.</li>
-      <li><strong>See how your videos do</strong>: views, click-through, watch time, and live viewers from YouTube Analytics, plus views, likes, and watch time from TikTok, Instagram, and Facebook and your past broadcasts on Twitch, and which title habits go with your best videos.</li>
-    </ul>
-  </div>
+    <article class="feature flip">
+      <div class="copy">
+        <h2>Words that sound like you</h2>
+        <p>Write titles, descriptions, hashtags and tags for each platform, checked against its rules and
+        lengths. Upwell learns which titles do well on your channel. Writing help from AI is there if you
+        want it, and off if you don't.</p>
+      </div>
+      <div class="demo demo-words" aria-hidden="true">
+        <div class="field"><span class="lbl">Title</span><span class="val">I tried every cozy café in town (so you don't have to)</span><span class="count">54 / 100</span></div>
+        <div class="field"><span class="lbl">Hashtags</span><span class="chips"><em>#cozy</em><em>#cafe</em><em>#weekendvlog</em></span></div>
+        <div class="hint"><span class="dot"></span> Titles with a question do well on your channel</div>
+      </div>
+    </article>
 
-  <h2>Yours, locally</h2>
-  <p>Upwell runs on your own computer. Your videos and your library stay there. Nothing is uploaded
-  unless you choose a video and press a publish button, and then it goes only to your own accounts.
-  There are no Upwell servers, accounts, ads, or tracking.</p>
+    <article class="feature">
+      <div class="copy">
+        <h2>Post everywhere, from one place</h2>
+        <p>Send one video to YouTube, TikTok, Instagram Reels, Facebook Reels and Pinterest, each with its own
+        caption and settings. Post now or schedule it. Nothing goes out until you press Post.</p>
+      </div>
+      <div class="demo demo-post" aria-hidden="true">
+        <div class="dest"><span class="pdot yt"></span>YouTube<span class="st sched">Sat 10:00</span></div>
+        <div class="dest"><span class="pdot tt"></span>TikTok<span class="st posted">Posted</span></div>
+        <div class="dest"><span class="pdot ig"></span>Instagram Reels<span class="st posted">Posted</span></div>
+        <div class="dest"><span class="pdot fb"></span>Facebook Reels<span class="st ready">Ready</span></div>
+        <div class="dest"><span class="pdot pin"></span>Pinterest<span class="st ready">Ready</span></div>
+      </div>
+    </article>
 
-  <h2>YouTube</h2>
-  <p>When you connect a YouTube channel, Upwell asks Google for permission to upload videos, read your
-  channel's name, and manage your lives (schedule them and set their titles, tags, and thumbnails).
-  Upwell never deletes anything on YouTube. You can disconnect at any
-  time in Upwell's settings or at <a href="https://myaccount.google.com/connections">your Google Account's connections page</a>.</p>
+    <article class="feature flip">
+      <div class="copy">
+        <h2>Plan your week, and your lives</h2>
+        <p>See what's posted and what's coming on one calendar. Schedule your YouTube and Twitch lives with
+        their title and thumbnail ready, so you just press Start Streaming. Afterwards, mark the best
+        moments for chapters and cut Shorts from the recording.</p>
+      </div>
+      <div class="demo demo-week" aria-hidden="true">
+        <div class="day"><b>Mon</b><span class="item out">Posted</span></div>
+        <div class="day today"><b>Today</b><span class="item out">Posted</span></div>
+        <div class="day"><b>Wed</b></div>
+        <div class="day"><b>Thu</b><span class="item sched">8:00 PM</span></div>
+        <div class="day"><b>Fri</b><span class="item live">Live 7 PM</span></div>
+      </div>
+    </article>
 
-  <h2>TikTok, Instagram, and Facebook</h2>
-  <p>Connect your own TikTok account to post videos or send them to your TikTok drafts, and your Instagram professional account and
-  Facebook Page to post Reels. If you choose, Upwell can also read how your posts are doing there. You choose the caption, who can
-  watch, and every setting before anything is sent. Disconnect any time in Upwell's settings.</p>
+    <article class="feature">
+      <div class="copy">
+        <h2>See what's working</h2>
+        <p>Views, watch time, click-through and followers from each platform, side by side. Upwell shows the
+        typical numbers, not just the lucky ones, and which habits go with your best videos.</p>
+      </div>
+      <div class="demo demo-stats" aria-hidden="true">
+        <div class="tile"><span class="nm"><span class="pdot yt"></span>YouTube</span><span class="num">1.2K</span><span class="sub">subscribers · typical 860 views</span></div>
+        <div class="tile"><span class="nm"><span class="pdot tt"></span>TikTok</span><span class="num">4.2K</span><span class="sub">followers · typical 1.5K views</span></div>
+        <div class="tile"><span class="nm"><span class="pdot ig"></span>Instagram</span><span class="num">980</span><span class="sub">followers · typical 640 views</span></div>
+      </div>
+    </article>
+  </section>
 
-  <p>Read the <a href="privacy.html">privacy policy</a> and <a href="terms.html">terms of service</a> for the details.</p>
+  <section id="local" class="local">
+    <h2>Yours, locally</h2>
+    <div class="local-grid">
+      <div><h3>On your computer</h3><p>Your videos, library and statistics stay on your own computer. There's no Upwell account to make and no ads or tracking.</p></div>
+      <div><h3>Only when you press Post</h3><p>Nothing is uploaded until you choose a video and press a post button, and then it goes straight to your own accounts.</p></div>
+      <div><h3>A sign-in helper that keeps nothing</h3><p>Signing in to TikTok, Facebook, Instagram or Pinterest passes a one-time code through a small helper on Cloudflare. It stores nothing.</p></div>
+      <div><h3>Backups if you want them</h3><p>Back up your library to a private folder in your own Google Drive, to carry it to another computer. It's off until you turn it on.</p></div>
+    </div>
+  </section>
 
-  <footer>
-    Upwell is an independent project and isn't affiliated with or endorsed by YouTube, Google, TikTok, Meta, or Twitch.
-    · <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of service</a>
-  </footer>
+  <section class="google">
+    <h2>How Upwell uses your YouTube and Google account</h2>
+    <p>When you connect a YouTube channel, Upwell asks Google for permission to upload the videos you
+    choose, read your channel's name and videos, schedule and update the lives you plan, and read your
+    channel's YouTube Analytics. Upwell never deletes anything on YouTube. What it reads stays on your
+    computer and is used only to show you your channel and what works on it. Drive backups use a separate
+    permission for a hidden folder only Upwell can see.</p>
+    <p>You can disconnect at any time in Upwell's settings or on
+    <a href="https://myaccount.google.com/connections">your Google Account's connections page</a>.
+    The <a href="privacy.html">privacy policy</a> has every detail.</p>
+  </section>
+
+  <section class="closing">
+    <img src="upwell.png" alt="" width="64" height="64">
+    <h2>Bring your work to the surface</h2>
+    <p>Upwell is in testing now. Want to try it early or hear when it's ready?</p>
+    <a class="button" href="mailto:hello@upwellcreator.com?subject=Upwell%20early%20access">Email hello@upwellcreator.com</a>
+  </section>
 </main>
+
+<footer class="site-foot">
+  <span>Upwell is an independent project and isn't affiliated with or endorsed by YouTube, Google, TikTok, Meta, Pinterest or Twitch.</span>
+  <span><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of service</a> · <a href="mailto:hello@upwellcreator.com">hello@upwellcreator.com</a></span>
+</footer>
 </body>
 </html>
